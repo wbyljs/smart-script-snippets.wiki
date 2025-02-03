@@ -8,7 +8,7 @@ The `{{}}` syntax is used to dynamically insert the arguments of your snippet in
         ["foo"] = { default = 1 },
     },
     Body = {
-        "foo is {{foo}}",
+        "foo is {{foo}}", -- It has to be the same name as the argument name.
     },
     ...
 }
