@@ -32,6 +32,14 @@ But it's not recommended, you should always do this:
 --@foo{#e=3 #b='hi'}
 ```
 
+# Types allowed as arguments
+Marker arguments can handle any datatypes, you can use functions call, dicts, tables, strings, ect.
+
+Example:
+```lua
+--@foo{#x={b=4,c=4} #emoji=🎶 #string='hi'}
+```
+
 # Good Practices
 - Never use double quotes to set string arguments, use single quotes
 ```lua
